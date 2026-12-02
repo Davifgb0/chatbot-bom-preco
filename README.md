@@ -37,7 +37,7 @@ A Rede de Supermercados "Bom Preço" recebe centenas de mensagens diárias no Wh
 
 *Amazon CloudWatch*: Monitoramento de logs, latência e disponibilidade.
 
-💻 *Protótipo Funcional em Python*
+💻 *Protótipo Funcional em Python*:
 Para validar a lógica de ingestão de dados, busca por relevância e guardrails antes da implantação em escala na nuvem, foi desenvolvido um protótipo local em Python (chatbot_bom_preco.py) sem dependências externas.
 
 *Funcionalidades Implementadas*:
