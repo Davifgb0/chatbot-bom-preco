@@ -25,7 +25,7 @@ A Rede de Supermercados "Bom Preço" recebe centenas de mensagens diárias no Wh
                                 ▼ (3. Resposta fundamentada sem alucinações)
 [Cliente no WhatsApp] ◀── [AWS Lambda / API Gateway]
 
-'''
+```
 
 ---
 
