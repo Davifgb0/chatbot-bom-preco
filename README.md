@@ -50,14 +50,17 @@ Ingestão e Indexação: Leitura automática de múltiplos arquivos .txt estrutu
 *Guardrail Anti-Alucinação*: Bloqueio de respostas fora do escopo da base de conhecimento, encaminhando o cliente para atendimento humano.
 
 ## 🚀 Como Executar Localmente
+
 Clone este repositório:
 
-Bash
+```bash
 git clone https://github.com/Davifgb0/chatbot-bom-preco.git
 cd chatbot-bom-preco
+```
+
 Execute o script em Python (requer Python 3.10+):
 
-```Bash
+```bash
 python chatbot_bom_preco.py
 ```
 
